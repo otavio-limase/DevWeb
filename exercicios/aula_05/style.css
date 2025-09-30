@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#CaixasDeEntrada {
+    display: flex;
+    flex-direction: column;;
+}
+
+#num1, #num2 {
+    width: 50%;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}
+
+#botoes {
+    display: flex;
+    background-color: blue;
+    justify-content: center;
+}
+
+#btnSomar, #btnSubtrair {
+    width: 70px;
+    height: 20px;
+    margin: 5px;
+}
+
+#s1 {
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+#s2 {
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+#s3 {
+    height: 100vh;
+    background-color: whitesmoke;
+}
+
+#menu-horizontal ul li {
+    display: inline-block;
+}
+
+#menu-horizontal ul li a {
+    font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    display: inline-block;
+    transition: background 1s;
+}
+
+#menu-horizontal ul li a:hover {
+    background-color: gray;
+    opacity: 0.5;
+}

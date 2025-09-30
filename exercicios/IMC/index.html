@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="PT - BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta keywords="saúdes, imc, vida, medico, nutricionista, bom peso, altura">
+    <title>Calcula IMC</title>
+    <script type="text/javascript" src="./script.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav id="menu-horizontal">
+        <ul>
+            <li> <a href="#Plano1">O que é o IMC</a></li>
+            <li> <a href="#Plano2">Calculadora de IMC</a></li>
+        </ul>
+    </nav>
+
+
+    <section id="Plano1">
+        <h1 id="principal">IMC</h1>
+        <h2 id="secundario">O que é o IMC?</h2>
+        <p id="texto">O IMC é uma medida usada para avaliar se uma pessoa está com baixo peso, peso adequado, sobrepeso
+            ou obesidade, a partir da relação entre o peso e a altura. <br>
+            A formula é: IMC = peso (em quilos)/ altura^2(em metros)
+        </p>
+        <p id="texto"> O conceito foi desenvolvido pelo matemático e estatístico belga Adolphe Quetelet, em 1832, por
+            isso ele também era conhecido como Índice de Quetelet.
+
+        </p>
+        <img src="./imagem.png" id="imagem">
+    </section>
+
+    <section id="Plano2">
+        <h2 id="secundario">CALCULADORA</h2>
+        <p>Insira os itens solicitados para calcular seu imc e classificá-lo</p>
+        <div id="CaixasDeEntrada">
+            <input id="altura" type="number" placeholder="Digite sua altura:">
+            <input id="peso" type="number" placeholder="Digite seu peso:">
+        </div>
+
+        <div id="botoes">
+            <button id="calcular" onclick="calcula()">CALCULAR</button>
+        </div>
+        <div>
+            <p id="resp"></p>
+        </div>
+
+    </section>
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requisições</title>
+    <link rel="stylesheet" href="./style.css">
+    <script type="text/javascript" src="./script.js"></script>
+</head>
+
+<body>
+    <h1>Exemplo de tabela</h1>
+    <div id="containerTabela">
+        <table id="tabela">
+            <caption>
+                Titulo geral
+            </caption>
+            <thead>
+                <tr>
+                    <th>Titulo coluna 1</th>
+                    <th>Titulo coluna 2</th>
+                    <th>Titulo coluna 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>conteudo 1</td>
+                    <td>conteudo 2</td>
+                    <td>conteudo 3</td>
+                </tr>
+                <tr>
+                    <td colspan="2">conteudo 1</td>
+                    <td rowspan="2">conteudo 3</td>
+                </tr>
+                <tr>
+                    <td>conteudo 1</td>
+                    <td>conteudo 2</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">rodapé</td>
+                </tr>
+            </tfoot>
+        </table>
+        <h1>Tabela com API</h1>
+        <button onclick="getAvatar()">Requisita API</button>
+        <div id="respAPI">
+        </div>
+</body>
+
+</html>

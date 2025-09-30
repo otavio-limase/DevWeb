@@ -1,0 +1,147 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== ESTILOS GERAIS ===== */
+body {
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== TÍTULOS ===== */
+#principal {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #00796b;
+    margin-bottom: 10px;
+}
+
+#secundario {
+    font-size: 1.5rem;
+    color: #004d40;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ===== TEXTOS ===== */
+#texto {
+    font-size: 1rem;
+    text-align: justify;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto 15px;
+}
+
+/* ===== SEÇÕES ===== */
+section {
+    width: 100%;
+    max-width: 700px;
+    background: #ffffffcc;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    height: 100vh;
+}
+
+/* ===== CAIXAS DE ENTRADA ===== */
+#CaixasDeEntrada {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#CaixasDeEntrada input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+#CaixasDeEntrada input:focus {
+    border-color: #00796b;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 121, 107, 0.5);
+}
+
+/* ===== BOTÕES ===== */
+#botoes {
+    display: flex;
+    justify-content: center;
+}
+
+#calcular {
+    background-color: #00796b;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#calcular:hover {
+    background-color: #004d40;
+    transform: scale(1.05);
+}
+
+/* ===== RESULTADO ===== */
+#resp {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    margin-top: 15px;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 500px) {
+    #CaixasDeEntrada {
+        flex-direction: column;
+    }
+
+    #principal {
+        font-size: 2rem;
+    }
+
+    #secundario {
+        font-size: 1.3rem;
+    }
+}
+
+#menu-horizontal ul li a {
+    font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+        "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    display: inline-block;
+    transition: background 1s;
+}
+
+#menu-horizontal ul li a:hover {
+    background-color: gray;
+    opacity: 0.5;
+}
+
+#imagem{
+    max-width: 100%;         /* Faz a imagem se ajustar ao tamanho do container */
+    height: auto;            /* Mantém a proporção original */
+    display: block;          /* Evita espaços indesejados abaixo da imagem */
+    margin: 0 auto;          /* Centraliza a imagem no container */
+    border-radius: 8px;      /* Bordas levemente arredondadas */
+    object-fit: cover;       /* Garante que a imagem se ajuste bem em cards ou divs */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}

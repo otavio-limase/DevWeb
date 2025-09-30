@@ -1,0 +1,95 @@
+/* ===== RESET BÁSICO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* ===== TÍTULOS ===== */
+h1 {
+    margin: 20px 0 10px;
+    font-size: 1.8rem;
+    color: #2c3e50;
+}
+
+/* ===== BOTÃO ===== */
+button {
+    padding: 10px 20px;
+    margin: 15px 0;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #3498db;
+    color: white;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #2980b9;
+}
+
+/* ===== CONTAINER DA TABELA ===== */
+#containerTabela, 
+#respAPI {
+    margin-top: 20px;
+    overflow-x: auto; /* Scroll horizontal em telas pequenas */
+}
+
+/* ===== TABELAS ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: white;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption {
+    background: #2c3e50;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+thead {
+    background: #34495e;
+    color: white;
+}
+
+thead th {
+    padding: 12px;
+    text-align: left;
+}
+
+tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tbody tr:hover {
+    background: #ecf0f1;
+}
+
+tfoot td {
+    background: #bdc3c7;
+    padding: 12px;
+    font-weight: bold;
+    text-align: center;
+}
